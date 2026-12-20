@@ -1,0 +1,15 @@
+ git clone link
+
+git status
+
+git add . stages changes under the current directory and its subfolders.
+git add --all stages changes across the entire repository, even if you run it from a subfolder.
+git add * stage all visible change except deleted
+git add *.txt
+
+git reset
+
+git commit -m "hehe" commint ke repo lokal
+
+git log --oneline
+git log
